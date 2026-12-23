@@ -1,0 +1,30 @@
+# 公共版权 / CC-BY 影片
+# 分辨率由 ffprobe 实测，不是文件名猜测
+# 来源：Blender Foundation 开放电影、Kodi 演示镜像
+# 这些是开源电影，不是院线新片；无第三方资源站、无台标
+
+#EXTM3U
+
+# 4K
+#EXTINF:-1 tvg-name="Big Buck Bunny 4K" group-title="公共版权 4K",Big Buck Bunny (2008) · 3840×2160 · H.264
+https://mirrors.mit.edu/kodi/demo-files/BBB/bbb_sunflower_2160p_30fps_normal.mp4
+
+#EXTINF:-1 tvg-name="Sintel 4K" group-title="公共版权 4K",Sintel (2010) · 4096×1744 · HEVC
+https://fernandoruizrico.com/examples/test-media/video/sintel/sintel-4K-HEVC.mp4
+
+# 1080P
+#EXTINF:-1 tvg-name="Big Buck Bunny 1080P" group-title="公共版权 1080P",Big Buck Bunny (2008) · 1920×1080 · H.264
+https://mirrors.mit.edu/kodi/demo-files/BBB/bbb_sunflower_1080p_30fps_normal.mp4
+
+#EXTINF:-1 tvg-name="Sintel 1080P" group-title="公共版权 1080P",Sintel (2010) · 1926×820 · HEVC
+https://fernandoruizrico.com/examples/test-media/video/sintel/sintel-1080p-HEVC.mp4
+
+#EXTINF:-1 tvg-name="Caminandes 3 1080P" group-title="公共版权 1080P",Caminandes 3 (2016) · 1920×1080 · H.264
+https://fernandoruizrico.com/examples/test-media/video/caminandes-llamigos/caminandes_llamigos_1080p.mp4
+
+#EXTINF:-1 tvg-name="Caminandes 3 1080P HEVC" group-title="公共版权 1080P",Caminandes 3 (2016) · 1920×1080 · HEVC
+https://fernandoruizrico.com/examples/test-media/video/caminandes-llamigos/caminandes_llamigos_1080p_hevc.mp4
+
+# 720P
+#EXTINF:-1 tvg-name="Tears of Steel 720P" group-title="公共版权 720P",Tears of Steel (2012) · 1280×534 · H.264
+https://download.blender.org/demo/movies/ToS/tears_of_steel_720p.mov
